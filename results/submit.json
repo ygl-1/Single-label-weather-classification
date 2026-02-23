@@ -1,0 +1,7291 @@
+{
+  "annotations": [
+    {
+      "filename": "2477.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9974405765533447
+    },
+    {
+      "filename": "2759.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9943315982818604
+    },
+    {
+      "filename": "2885.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9826449751853943
+    },
+    {
+      "filename": "2460.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9933956265449524
+    },
+    {
+      "filename": "2899.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.8105614185333252
+    },
+    {
+      "filename": "2479.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9984480142593384
+    },
+    {
+      "filename": "2354.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9952314496040344
+    },
+    {
+      "filename": "2677.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9482982158660889
+    },
+    {
+      "filename": "2613.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.8820058107376099
+    },
+    {
+      "filename": "2719.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.999458372592926
+    },
+    {
+      "filename": "2425.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9996142387390137
+    },
+    {
+      "filename": "2530.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9819056987762451
+    },
+    {
+      "filename": "2788.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9926653504371643
+    },
+    {
+      "filename": "2424.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.99339359998703
+    },
+    {
+      "filename": "2275.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9793917536735535
+    },
+    {
+      "filename": "2482.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.6865171790122986
+    },
+    {
+      "filename": "2618.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9979658126831055
+    },
+    {
+      "filename": "2531.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.8244020342826843
+    },
+    {
+      "filename": "2893.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9967467784881592
+    },
+    {
+      "filename": "2442.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9964510202407837
+    },
+    {
+      "filename": "2265.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.7974912524223328
+    },
+    {
+      "filename": "2540.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9892674088478088
+    },
+    {
+      "filename": "2432.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.2431003749370575
+    },
+    {
+      "filename": "2778.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9994756579399109
+    },
+    {
+      "filename": "2484.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9363874197006226
+    },
+    {
+      "filename": "2596.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9679983854293823
+    },
+    {
+      "filename": "2681.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9898971319198608
+    },
+    {
+      "filename": "2375.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9990569949150085
+    },
+    {
+      "filename": "2901.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9994872808456421
+    },
+    {
+      "filename": "2754.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9970332384109497
+    },
+    {
+      "filename": "2383.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9887141585350037
+    },
+    {
+      "filename": "2281.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9981573224067688
+    },
+    {
+      "filename": "2481.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.962464451789856
+    },
+    {
+      "filename": "2422.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9997710585594177
+    },
+    {
+      "filename": "2571.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9960159659385681
+    },
+    {
+      "filename": "2587.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.4661242663860321
+    },
+    {
+      "filename": "2374.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9974556565284729
+    },
+    {
+      "filename": "2581.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9983184337615967
+    },
+    {
+      "filename": "2672.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9741314053535461
+    },
+    {
+      "filename": "2872.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.42377516627311707
+    },
+    {
+      "filename": "2866.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9965161085128784
+    },
+    {
+      "filename": "2311.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.3606833815574646
+    },
+    {
+      "filename": "2889.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.761631429195404
+    },
+    {
+      "filename": "2289.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9928691983222961
+    },
+    {
+      "filename": "2504.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9942325949668884
+    },
+    {
+      "filename": "2441.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9427881240844727
+    },
+    {
+      "filename": "2254.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.4486071765422821
+    },
+    {
+      "filename": "2279.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.6265650391578674
+    },
+    {
+      "filename": "2404.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9940133690834045
+    },
+    {
+      "filename": "2799.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9962005019187927
+    },
+    {
+      "filename": "2578.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.7951152920722961
+    },
+    {
+      "filename": "2841.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9940206408500671
+    },
+    {
+      "filename": "2851.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9819025993347168
+    },
+    {
+      "filename": "2508.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9886670708656311
+    },
+    {
+      "filename": "2773.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.992716908454895
+    },
+    {
+      "filename": "2288.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9804562330245972
+    },
+    {
+      "filename": "2595.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.8973154425621033
+    },
+    {
+      "filename": "2335.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9990880489349365
+    },
+    {
+      "filename": "2757.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9989996552467346
+    },
+    {
+      "filename": "2678.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9930317401885986
+    },
+    {
+      "filename": "2252.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.989894688129425
+    },
+    {
+      "filename": "2478.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9613456726074219
+    },
+    {
+      "filename": "2826.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.6886618137359619
+    },
+    {
+      "filename": "2560.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.7669601440429688
+    },
+    {
+      "filename": "2575.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.99882572889328
+    },
+    {
+      "filename": "2307.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.5006381869316101
+    },
+    {
+      "filename": "2597.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9568706154823303
+    },
+    {
+      "filename": "2302.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9992552399635315
+    },
+    {
+      "filename": "2898.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9996562004089355
+    },
+    {
+      "filename": "2552.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9928826093673706
+    },
+    {
+      "filename": "2428.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.3645666837692261
+    },
+    {
+      "filename": "2367.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9672181010246277
+    },
+    {
+      "filename": "2877.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9970114231109619
+    },
+    {
+      "filename": "2556.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9968275427818298
+    },
+    {
+      "filename": "2894.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9977096319198608
+    },
+    {
+      "filename": "2371.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9993171691894531
+    },
+    {
+      "filename": "2214.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.999297022819519
+    },
+    {
+      "filename": "2492.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9985412359237671
+    },
+    {
+      "filename": "2811.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9992192983627319
+    },
+    {
+      "filename": "2667.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9929512143135071
+    },
+    {
+      "filename": "2433.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.958820104598999
+    },
+    {
+      "filename": "2637.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9511865973472595
+    },
+    {
+      "filename": "2897.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9958689212799072
+    },
+    {
+      "filename": "2873.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9330029487609863
+    },
+    {
+      "filename": "2411.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.8501415252685547
+    },
+    {
+      "filename": "2782.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.323373019695282
+    },
+    {
+      "filename": "2235.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9544605612754822
+    },
+    {
+      "filename": "2824.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9200395941734314
+    },
+    {
+      "filename": "2725.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9991706609725952
+    },
+    {
+      "filename": "2446.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.999428927898407
+    },
+    {
+      "filename": "2431.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9980589747428894
+    },
+    {
+      "filename": "2303.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9271031022071838
+    },
+    {
+      "filename": "2238.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9968894124031067
+    },
+    {
+      "filename": "2240.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9995664954185486
+    },
+    {
+      "filename": "2640.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9522496461868286
+    },
+    {
+      "filename": "2812.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.40383490920066833
+    },
+    {
+      "filename": "2297.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9973770380020142
+    },
+    {
+      "filename": "2766.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9688522815704346
+    },
+    {
+      "filename": "2312.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9917136430740356
+    },
+    {
+      "filename": "2350.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9480432271957397
+    },
+    {
+      "filename": "2436.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.995337963104248
+    },
+    {
+      "filename": "2458.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9964458346366882
+    },
+    {
+      "filename": "2489.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9454106688499451
+    },
+    {
+      "filename": "2233.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.658425509929657
+    },
+    {
+      "filename": "2322.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9995161294937134
+    },
+    {
+      "filename": "2862.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.9596632122993469
+    },
+    {
+      "filename": "4491.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9858617782592773
+    },
+    {
+      "filename": "4322.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.8723063468933105
+    },
+    {
+      "filename": "4162.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9854710102081299
+    },
+    {
+      "filename": "4270.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9988999366760254
+    },
+    {
+      "filename": "4604.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.990426778793335
+    },
+    {
+      "filename": "4085.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9844470024108887
+    },
+    {
+      "filename": "4644.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.8573037981987
+    },
+    {
+      "filename": "4357.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9998918771743774
+    },
+    {
+      "filename": "4793.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9984902143478394
+    },
+    {
+      "filename": "4685.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9913265109062195
+    },
+    {
+      "filename": "4361.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.8870478868484497
+    },
+    {
+      "filename": "4423.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.974767804145813
+    },
+    {
+      "filename": "4339.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9979744553565979
+    },
+    {
+      "filename": "4438.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9989946484565735
+    },
+    {
+      "filename": "4292.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.7136020660400391
+    },
+    {
+      "filename": "4574.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.4231962561607361
+    },
+    {
+      "filename": "4261.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9870395064353943
+    },
+    {
+      "filename": "4407.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9962161183357239
+    },
+    {
+      "filename": "4581.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9908599257469177
+    },
+    {
+      "filename": "4104.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.7948369979858398
+    },
+    {
+      "filename": "4419.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9910411238670349
+    },
+    {
+      "filename": "4463.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9751317501068115
+    },
+    {
+      "filename": "4759.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.994696855545044
+    },
+    {
+      "filename": "4699.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9319831728935242
+    },
+    {
+      "filename": "4658.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9773592352867126
+    },
+    {
+      "filename": "4550.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.948386549949646
+    },
+    {
+      "filename": "4324.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9947881698608398
+    },
+    {
+      "filename": "4536.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9994956254959106
+    },
+    {
+      "filename": "4360.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9991174340248108
+    },
+    {
+      "filename": "4163.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9167054891586304
+    },
+    {
+      "filename": "4326.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9970216155052185
+    },
+    {
+      "filename": "4405.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.8863110542297363
+    },
+    {
+      "filename": "4349.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9939362406730652
+    },
+    {
+      "filename": "4916.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.8273424506187439
+    },
+    {
+      "filename": "4823.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9972637891769409
+    },
+    {
+      "filename": "4521.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9589916467666626
+    },
+    {
+      "filename": "4899.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9973171353340149
+    },
+    {
+      "filename": "4570.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9986408352851868
+    },
+    {
+      "filename": "4626.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9937140345573425
+    },
+    {
+      "filename": "4705.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9580492973327637
+    },
+    {
+      "filename": "4351.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.7219532132148743
+    },
+    {
+      "filename": "4741.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.7810280323028564
+    },
+    {
+      "filename": "4609.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.8729951977729797
+    },
+    {
+      "filename": "4826.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.6713796854019165
+    },
+    {
+      "filename": "4255.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9995518326759338
+    },
+    {
+      "filename": "4520.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9955651164054871
+    },
+    {
+      "filename": "4907.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.8137653470039368
+    },
+    {
+      "filename": "4799.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9922842383384705
+    },
+    {
+      "filename": "4545.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9530361294746399
+    },
+    {
+      "filename": "4725.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9839977025985718
+    },
+    {
+      "filename": "4445.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9323841333389282
+    },
+    {
+      "filename": "4518.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.5264496207237244
+    },
+    {
+      "filename": "4183.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9823400974273682
+    },
+    {
+      "filename": "4576.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.8147872686386108
+    },
+    {
+      "filename": "4505.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9804006814956665
+    },
+    {
+      "filename": "4087.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9826122522354126
+    },
+    {
+      "filename": "4424.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.6240028142929077
+    },
+    {
+      "filename": "4738.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9989547729492188
+    },
+    {
+      "filename": "4593.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.630487322807312
+    },
+    {
+      "filename": "4917.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.999187171459198
+    },
+    {
+      "filename": "4454.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9995232820510864
+    },
+    {
+      "filename": "4752.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.997676432132721
+    },
+    {
+      "filename": "4513.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9874706864356995
+    },
+    {
+      "filename": "4620.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.7920035719871521
+    },
+    {
+      "filename": "4430.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9987768530845642
+    },
+    {
+      "filename": "4117.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9955453872680664
+    },
+    {
+      "filename": "4654.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.8915548324584961
+    },
+    {
+      "filename": "4198.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9961627721786499
+    },
+    {
+      "filename": "4689.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9387534856796265
+    },
+    {
+      "filename": "4775.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.917057454586029
+    },
+    {
+      "filename": "4383.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9620258808135986
+    },
+    {
+      "filename": "4866.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9975895881652832
+    },
+    {
+      "filename": "4788.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.993760883808136
+    },
+    {
+      "filename": "4179.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.8690586090087891
+    },
+    {
+      "filename": "4323.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9982731342315674
+    },
+    {
+      "filename": "4717.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9989408850669861
+    },
+    {
+      "filename": "4782.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9982075691223145
+    },
+    {
+      "filename": "4681.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.752821147441864
+    },
+    {
+      "filename": "4152.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9624695181846619
+    },
+    {
+      "filename": "4278.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.46782752871513367
+    },
+    {
+      "filename": "4807.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.6067448258399963
+    },
+    {
+      "filename": "4481.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.6059169769287109
+    },
+    {
+      "filename": "4459.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9995899796485901
+    },
+    {
+      "filename": "4768.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9306910634040833
+    },
+    {
+      "filename": "4664.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.7646336555480957
+    },
+    {
+      "filename": "4394.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9989946484565735
+    },
+    {
+      "filename": "4101.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9989134073257446
+    },
+    {
+      "filename": "4667.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9971357583999634
+    },
+    {
+      "filename": "4185.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9955620765686035
+    },
+    {
+      "filename": "4393.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.8402815461158752
+    },
+    {
+      "filename": "4242.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9927663803100586
+    },
+    {
+      "filename": "4871.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.996732234954834
+    },
+    {
+      "filename": "4902.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9976387023925781
+    },
+    {
+      "filename": "4810.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.8715341687202454
+    },
+    {
+      "filename": "4840.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9767690896987915
+    },
+    {
+      "filename": "4696.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.570061206817627
+    },
+    {
+      "filename": "4695.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.6251310706138611
+    },
+    {
+      "filename": "4246.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9317395091056824
+    },
+    {
+      "filename": "4452.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9982351064682007
+    },
+    {
+      "filename": "4860.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9978024363517761
+    },
+    {
+      "filename": "4337.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9974796175956726
+    },
+    {
+      "filename": "4791.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9952830672264099
+    },
+    {
+      "filename": "4551.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9987040758132935
+    },
+    {
+      "filename": "4298.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.998408854007721
+    },
+    {
+      "filename": "4652.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.6021742820739746
+    },
+    {
+      "filename": "4192.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9973353743553162
+    },
+    {
+      "filename": "4760.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9920948147773743
+    },
+    {
+      "filename": "4559.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9263259768486023
+    },
+    {
+      "filename": "4204.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9974666833877563
+    },
+    {
+      "filename": "4319.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.962056577205658
+    },
+    {
+      "filename": "4231.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9967281818389893
+    },
+    {
+      "filename": "4711.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9944093823432922
+    },
+    {
+      "filename": "4095.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9835761189460754
+    },
+    {
+      "filename": "4279.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9724546670913696
+    },
+    {
+      "filename": "4328.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9957091808319092
+    },
+    {
+      "filename": "4106.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9845955967903137
+    },
+    {
+      "filename": "4847.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.998810887336731
+    },
+    {
+      "filename": "4116.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9891180396080017
+    },
+    {
+      "filename": "4742.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9974754452705383
+    },
+    {
+      "filename": "4874.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9927518367767334
+    },
+    {
+      "filename": "4145.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.6270098090171814
+    },
+    {
+      "filename": "4740.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9793829321861267
+    },
+    {
+      "filename": "4304.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9960758090019226
+    },
+    {
+      "filename": "4433.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9952362179756165
+    },
+    {
+      "filename": "4128.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9994065761566162
+    },
+    {
+      "filename": "4627.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9311889410018921
+    },
+    {
+      "filename": "4842.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9984251260757446
+    },
+    {
+      "filename": "4094.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9444484114646912
+    },
+    {
+      "filename": "4556.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9992483258247375
+    },
+    {
+      "filename": "4014.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9998899698257446
+    },
+    {
+      "filename": "3661.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9930081367492676
+    },
+    {
+      "filename": "3767.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9005855917930603
+    },
+    {
+      "filename": "3748.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.944305956363678
+    },
+    {
+      "filename": "3730.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9721864461898804
+    },
+    {
+      "filename": "3991.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9995099306106567
+    },
+    {
+      "filename": "3670.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9969026446342468
+    },
+    {
+      "filename": "3992.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.8193269968032837
+    },
+    {
+      "filename": "3708.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9362614750862122
+    },
+    {
+      "filename": "3754.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.3594253957271576
+    },
+    {
+      "filename": "3704.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9631941318511963
+    },
+    {
+      "filename": "3603.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.5140975713729858
+    },
+    {
+      "filename": "3628.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.42036330699920654
+    },
+    {
+      "filename": "3906.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.8456043004989624
+    },
+    {
+      "filename": "3802.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.4935426414012909
+    },
+    {
+      "filename": "3712.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.7105167508125305
+    },
+    {
+      "filename": "3623.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9876353144645691
+    },
+    {
+      "filename": "3757.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9994213581085205
+    },
+    {
+      "filename": "3941.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9991936087608337
+    },
+    {
+      "filename": "3869.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.36937668919563293
+    },
+    {
+      "filename": "3849.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.40502724051475525
+    },
+    {
+      "filename": "3903.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9767647385597229
+    },
+    {
+      "filename": "4026.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.8850919604301453
+    },
+    {
+      "filename": "3947.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9919021725654602
+    },
+    {
+      "filename": "3745.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.889433741569519
+    },
+    {
+      "filename": "3656.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.991040050983429
+    },
+    {
+      "filename": "3820.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.8976525664329529
+    },
+    {
+      "filename": "3776.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9644493460655212
+    },
+    {
+      "filename": "3658.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.6256760954856873
+    },
+    {
+      "filename": "3862.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.5166911482810974
+    },
+    {
+      "filename": "4048.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.7649491429328918
+    },
+    {
+      "filename": "4066.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9993618130683899
+    },
+    {
+      "filename": "4043.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.7148773074150085
+    },
+    {
+      "filename": "3812.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9643548130989075
+    },
+    {
+      "filename": "4042.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.33229175209999084
+    },
+    {
+      "filename": "3910.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.5983293652534485
+    },
+    {
+      "filename": "3848.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.5087358355522156
+    },
+    {
+      "filename": "3817.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.7771582007408142
+    },
+    {
+      "filename": "3938.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9851083159446716
+    },
+    {
+      "filename": "3826.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.4213852882385254
+    },
+    {
+      "filename": "3739.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9311579465866089
+    },
+    {
+      "filename": "3641.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.943213939666748
+    },
+    {
+      "filename": "3945.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.5254678726196289
+    },
+    {
+      "filename": "3625.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.5954173803329468
+    },
+    {
+      "filename": "3916.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9578074812889099
+    },
+    {
+      "filename": "3986.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.757843017578125
+    },
+    {
+      "filename": "4061.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.5750951170921326
+    },
+    {
+      "filename": "3679.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.5380781292915344
+    },
+    {
+      "filename": "3626.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9974223375320435
+    },
+    {
+      "filename": "4052.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.7288236618041992
+    },
+    {
+      "filename": "3643.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9226592183113098
+    },
+    {
+      "filename": "3905.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.6745961904525757
+    },
+    {
+      "filename": "3890.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9663527607917786
+    },
+    {
+      "filename": "3997.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.707756757736206
+    },
+    {
+      "filename": "3766.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.43993109464645386
+    },
+    {
+      "filename": "3969.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9999520778656006
+    },
+    {
+      "filename": "3759.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.8092310428619385
+    },
+    {
+      "filename": "3789.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9831120371818542
+    },
+    {
+      "filename": "3680.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9958335161209106
+    },
+    {
+      "filename": "3774.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.5940427184104919
+    },
+    {
+      "filename": "3832.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9453194737434387
+    },
+    {
+      "filename": "3814.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.4419644773006439
+    },
+    {
+      "filename": "3792.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.35999858379364014
+    },
+    {
+      "filename": "3710.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.8189786076545715
+    },
+    {
+      "filename": "3871.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.371089905500412
+    },
+    {
+      "filename": "3982.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.7374464273452759
+    },
+    {
+      "filename": "3646.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.6475903987884521
+    },
+    {
+      "filename": "3615.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.7525475025177002
+    },
+    {
+      "filename": "3924.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.8514060974121094
+    },
+    {
+      "filename": "3979.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.5861423015594482
+    },
+    {
+      "filename": "3672.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9969026446342468
+    },
+    {
+      "filename": "3635.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.7482030987739563
+    },
+    {
+      "filename": "6251.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9552815556526184
+    },
+    {
+      "filename": "6397.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9976049661636353
+    },
+    {
+      "filename": "6387.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.8585919141769409
+    },
+    {
+      "filename": "6156.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9201945066452026
+    },
+    {
+      "filename": "6445.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9603680968284607
+    },
+    {
+      "filename": "6417.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9943661689758301
+    },
+    {
+      "filename": "6179.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.8060235381126404
+    },
+    {
+      "filename": "6545.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9498779773712158
+    },
+    {
+      "filename": "6266.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9969224333763123
+    },
+    {
+      "filename": "6552.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9806485772132874
+    },
+    {
+      "filename": "6165.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9551814794540405
+    },
+    {
+      "filename": "6228.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9676767587661743
+    },
+    {
+      "filename": "6215.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9935625791549683
+    },
+    {
+      "filename": "6294.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9887627959251404
+    },
+    {
+      "filename": "6592.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9722678065299988
+    },
+    {
+      "filename": "6382.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9947999715805054
+    },
+    {
+      "filename": "6309.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.8678644895553589
+    },
+    {
+      "filename": "6699.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.980600893497467
+    },
+    {
+      "filename": "6356.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.7031132578849792
+    },
+    {
+      "filename": "6358.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.8744935989379883
+    },
+    {
+      "filename": "6210.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.905936598777771
+    },
+    {
+      "filename": "6486.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.6071555614471436
+    },
+    {
+      "filename": "6620.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9928896427154541
+    },
+    {
+      "filename": "6601.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9828410148620605
+    },
+    {
+      "filename": "6280.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.8782985210418701
+    },
+    {
+      "filename": "6116.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9962500929832458
+    },
+    {
+      "filename": "6206.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9763156175613403
+    },
+    {
+      "filename": "6345.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.995583713054657
+    },
+    {
+      "filename": "6375.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.447797954082489
+    },
+    {
+      "filename": "6411.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9603770971298218
+    },
+    {
+      "filename": "6497.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9580445289611816
+    },
+    {
+      "filename": "6676.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9873156547546387
+    },
+    {
+      "filename": "6632.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.5807859301567078
+    },
+    {
+      "filename": "6230.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9751521348953247
+    },
+    {
+      "filename": "6168.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.7575112581253052
+    },
+    {
+      "filename": "6696.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.6730093955993652
+    },
+    {
+      "filename": "6470.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.4104234576225281
+    },
+    {
+      "filename": "6469.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9747589826583862
+    },
+    {
+      "filename": "6550.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.938896894454956
+    },
+    {
+      "filename": "6247.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9782924056053162
+    },
+    {
+      "filename": "6123.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.991399884223938
+    },
+    {
+      "filename": "6670.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.793088436126709
+    },
+    {
+      "filename": "6482.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9741804003715515
+    },
+    {
+      "filename": "6460.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9340255856513977
+    },
+    {
+      "filename": "6465.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.5199065804481506
+    },
+    {
+      "filename": "6331.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.870046854019165
+    },
+    {
+      "filename": "6158.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.7790188789367676
+    },
+    {
+      "filename": "6219.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.983662486076355
+    },
+    {
+      "filename": "6125.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9981160163879395
+    },
+    {
+      "filename": "6538.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.8434720635414124
+    },
+    {
+      "filename": "6236.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.879994809627533
+    },
+    {
+      "filename": "6121.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9706801176071167
+    },
+    {
+      "filename": "6253.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9402810335159302
+    },
+    {
+      "filename": "6615.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9646594524383545
+    },
+    {
+      "filename": "6462.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.8905224800109863
+    },
+    {
+      "filename": "6505.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9497007727622986
+    },
+    {
+      "filename": "6166.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.4117794930934906
+    },
+    {
+      "filename": "6148.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.8216911554336548
+    },
+    {
+      "filename": "6371.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.6543064117431641
+    },
+    {
+      "filename": "6535.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9941744208335876
+    },
+    {
+      "filename": "6451.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9750815629959106
+    },
+    {
+      "filename": "6133.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9052636027336121
+    },
+    {
+      "filename": "6547.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9169901013374329
+    },
+    {
+      "filename": "6449.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9414024949073792
+    },
+    {
+      "filename": "6544.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9104790687561035
+    },
+    {
+      "filename": "6260.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9763156175613403
+    },
+    {
+      "filename": "6526.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9916901588439941
+    },
+    {
+      "filename": "6546.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.7893897294998169
+    },
+    {
+      "filename": "6403.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.798914909362793
+    },
+    {
+      "filename": "6392.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9613072276115417
+    },
+    {
+      "filename": "6425.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9888098835945129
+    },
+    {
+      "filename": "6171.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.8273937106132507
+    },
+    {
+      "filename": "6195.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.710421085357666
+    },
+    {
+      "filename": "6418.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.8705527782440186
+    },
+    {
+      "filename": "6390.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9944514632225037
+    },
+    {
+      "filename": "6648.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9933298230171204
+    },
+    {
+      "filename": "6274.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.8365132808685303
+    },
+    {
+      "filename": "6706.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.8835482597351074
+    },
+    {
+      "filename": "6530.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.6506875157356262
+    },
+    {
+      "filename": "6170.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9701049327850342
+    },
+    {
+      "filename": "6524.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.9009389281272888
+    },
+    {
+      "filename": "6174.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9965541362762451
+    },
+    {
+      "filename": "6363.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9110771417617798
+    },
+    {
+      "filename": "6621.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9946894645690918
+    },
+    {
+      "filename": "6725.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.7062795162200928
+    },
+    {
+      "filename": "6599.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9478556513786316
+    },
+    {
+      "filename": "6598.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9941563606262207
+    },
+    {
+      "filename": "6281.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.7797060012817383
+    },
+    {
+      "filename": "6437.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.6523852944374084
+    },
+    {
+      "filename": "6485.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.8738688826560974
+    },
+    {
+      "filename": "6540.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9413414597511292
+    },
+    {
+      "filename": "6499.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.33504265546798706
+    },
+    {
+      "filename": "6537.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.4104234576225281
+    },
+    {
+      "filename": "6466.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.8897390365600586
+    },
+    {
+      "filename": "6217.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.26273539662361145
+    },
+    {
+      "filename": "6369.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.6964713931083679
+    },
+    {
+      "filename": "6429.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9772157669067383
+    },
+    {
+      "filename": "0209.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9709656238555908
+    },
+    {
+      "filename": "0213.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9756461977958679
+    },
+    {
+      "filename": "0570.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.995559811592102
+    },
+    {
+      "filename": "0163.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9969009160995483
+    },
+    {
+      "filename": "0268.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.44152000546455383
+    },
+    {
+      "filename": "0566.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.6842028498649597
+    },
+    {
+      "filename": "0195.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9898719191551208
+    },
+    {
+      "filename": "0343.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9988840222358704
+    },
+    {
+      "filename": "0329.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.995145857334137
+    },
+    {
+      "filename": "0482.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9936471581459045
+    },
+    {
+      "filename": "0590.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.38041627407073975
+    },
+    {
+      "filename": "0048.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9949536919593811
+    },
+    {
+      "filename": "0507.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9651899933815002
+    },
+    {
+      "filename": "0437.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9974995255470276
+    },
+    {
+      "filename": "0179.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9984018206596375
+    },
+    {
+      "filename": "0062.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9861150979995728
+    },
+    {
+      "filename": "0281.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9970532655715942
+    },
+    {
+      "filename": "0307.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9920892715454102
+    },
+    {
+      "filename": "0423.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9944934844970703
+    },
+    {
+      "filename": "0226.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9965893030166626
+    },
+    {
+      "filename": "0146.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9941213726997375
+    },
+    {
+      "filename": "0309.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9997658133506775
+    },
+    {
+      "filename": "0242.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9660625457763672
+    },
+    {
+      "filename": "0328.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.991952121257782
+    },
+    {
+      "filename": "0326.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.49842461943626404
+    },
+    {
+      "filename": "0532.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9999456405639648
+    },
+    {
+      "filename": "0296.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.990419328212738
+    },
+    {
+      "filename": "0515.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.7929441928863525
+    },
+    {
+      "filename": "0143.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9998096823692322
+    },
+    {
+      "filename": "0057.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.7195404767990112
+    },
+    {
+      "filename": "0222.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9855742454528809
+    },
+    {
+      "filename": "0239.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.970460832118988
+    },
+    {
+      "filename": "0449.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9984795451164246
+    },
+    {
+      "filename": "0411.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.99617600440979
+    },
+    {
+      "filename": "0045.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9999464750289917
+    },
+    {
+      "filename": "0250.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9886313080787659
+    },
+    {
+      "filename": "0049.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9976734519004822
+    },
+    {
+      "filename": "0457.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9737262725830078
+    },
+    {
+      "filename": "0034.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9984440207481384
+    },
+    {
+      "filename": "0103.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9987357258796692
+    },
+    {
+      "filename": "0068.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9300475716590881
+    },
+    {
+      "filename": "0211.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9804470539093018
+    },
+    {
+      "filename": "0246.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9998388290405273
+    },
+    {
+      "filename": "0016.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9967717528343201
+    },
+    {
+      "filename": "0429.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9772741794586182
+    },
+    {
+      "filename": "0584.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9940609335899353
+    },
+    {
+      "filename": "0115.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9861400127410889
+    },
+    {
+      "filename": "0193.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9966092109680176
+    },
+    {
+      "filename": "0282.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.8388271927833557
+    },
+    {
+      "filename": "0158.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9439204931259155
+    },
+    {
+      "filename": "0354.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9810987114906311
+    },
+    {
+      "filename": "0471.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.5476089715957642
+    },
+    {
+      "filename": "0253.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9995481371879578
+    },
+    {
+      "filename": "0235.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9992826581001282
+    },
+    {
+      "filename": "0388.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9991631507873535
+    },
+    {
+      "filename": "0544.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9973121881484985
+    },
+    {
+      "filename": "0434.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.979649007320404
+    },
+    {
+      "filename": "0557.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9983239769935608
+    },
+    {
+      "filename": "0474.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9207800030708313
+    },
+    {
+      "filename": "0305.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.998101532459259
+    },
+    {
+      "filename": "0023.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.7058113217353821
+    },
+    {
+      "filename": "0003.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.7566207647323608
+    },
+    {
+      "filename": "0228.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.8763331770896912
+    },
+    {
+      "filename": "0130.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9934345483779907
+    },
+    {
+      "filename": "0541.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9014261960983276
+    },
+    {
+      "filename": "0402.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9448626637458801
+    },
+    {
+      "filename": "0550.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9963895678520203
+    },
+    {
+      "filename": "0182.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9829930663108826
+    },
+    {
+      "filename": "0121.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9594640731811523
+    },
+    {
+      "filename": "0356.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9872243404388428
+    },
+    {
+      "filename": "0136.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9884827733039856
+    },
+    {
+      "filename": "0552.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9990590214729309
+    },
+    {
+      "filename": "0082.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9137441515922546
+    },
+    {
+      "filename": "0384.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9897977113723755
+    },
+    {
+      "filename": "0386.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.4875370264053345
+    },
+    {
+      "filename": "0459.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9958945512771606
+    },
+    {
+      "filename": "0391.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9940405488014221
+    },
+    {
+      "filename": "0383.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9967504739761353
+    },
+    {
+      "filename": "0430.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9967656135559082
+    },
+    {
+      "filename": "0138.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9509433507919312
+    },
+    {
+      "filename": "0184.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9985679388046265
+    },
+    {
+      "filename": "0418.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9983183145523071
+    },
+    {
+      "filename": "0293.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9998778104782104
+    },
+    {
+      "filename": "0032.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9841609597206116
+    },
+    {
+      "filename": "0483.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9962142109870911
+    },
+    {
+      "filename": "0070.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9914249181747437
+    },
+    {
+      "filename": "0061.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.7350462675094604
+    },
+    {
+      "filename": "0554.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9969480633735657
+    },
+    {
+      "filename": "0065.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9995256662368774
+    },
+    {
+      "filename": "0352.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.9971522092819214
+    },
+    {
+      "filename": "1923.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9994844198226929
+    },
+    {
+      "filename": "1889.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9917221665382385
+    },
+    {
+      "filename": "1986.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9979398846626282
+    },
+    {
+      "filename": "1952.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9992484450340271
+    },
+    {
+      "filename": "1890.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9943384528160095
+    },
+    {
+      "filename": "2171.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9947157502174377
+    },
+    {
+      "filename": "1898.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9904919266700745
+    },
+    {
+      "filename": "1873.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9960957169532776
+    },
+    {
+      "filename": "2132.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9950138926506042
+    },
+    {
+      "filename": "2197.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9954710006713867
+    },
+    {
+      "filename": "1982.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.8837672472000122
+    },
+    {
+      "filename": "1918.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9998698234558105
+    },
+    {
+      "filename": "2146.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9966585636138916
+    },
+    {
+      "filename": "2178.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9986308217048645
+    },
+    {
+      "filename": "2010.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9654861688613892
+    },
+    {
+      "filename": "2008.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9746837615966797
+    },
+    {
+      "filename": "2177.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.517316997051239
+    },
+    {
+      "filename": "2130.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9965977072715759
+    },
+    {
+      "filename": "2030.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9810509085655212
+    },
+    {
+      "filename": "2142.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9622527956962585
+    },
+    {
+      "filename": "2028.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9998527765274048
+    },
+    {
+      "filename": "2135.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.998110294342041
+    },
+    {
+      "filename": "1990.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9888724684715271
+    },
+    {
+      "filename": "2202.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9971863627433777
+    },
+    {
+      "filename": "2100.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9932342171669006
+    },
+    {
+      "filename": "2080.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9377217888832092
+    },
+    {
+      "filename": "2173.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9910567998886108
+    },
+    {
+      "filename": "1964.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.8781337738037109
+    },
+    {
+      "filename": "1888.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.8760340809822083
+    },
+    {
+      "filename": "2064.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.698952853679657
+    },
+    {
+      "filename": "1930.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9973405003547668
+    },
+    {
+      "filename": "1996.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9987931251525879
+    },
+    {
+      "filename": "2017.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9304236769676208
+    },
+    {
+      "filename": "2203.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.996944010257721
+    },
+    {
+      "filename": "2104.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9992483258247375
+    },
+    {
+      "filename": "1882.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9896886348724365
+    },
+    {
+      "filename": "2125.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9762793183326721
+    },
+    {
+      "filename": "1862.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9636818766593933
+    },
+    {
+      "filename": "1972.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9978112578392029
+    },
+    {
+      "filename": "1935.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9994569420814514
+    },
+    {
+      "filename": "1939.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9783169627189636
+    },
+    {
+      "filename": "2190.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9981410503387451
+    },
+    {
+      "filename": "1832.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9488497376441956
+    },
+    {
+      "filename": "2029.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9600121378898621
+    },
+    {
+      "filename": "2049.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9909963607788086
+    },
+    {
+      "filename": "2133.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9992390871047974
+    },
+    {
+      "filename": "2060.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9724150896072388
+    },
+    {
+      "filename": "1931.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9994555115699768
+    },
+    {
+      "filename": "2144.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9994243383407593
+    },
+    {
+      "filename": "1844.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9906061291694641
+    },
+    {
+      "filename": "2032.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9976637363433838
+    },
+    {
+      "filename": "2051.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9185519814491272
+    },
+    {
+      "filename": "2166.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9733128547668457
+    },
+    {
+      "filename": "2157.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9811052680015564
+    },
+    {
+      "filename": "1925.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9508694410324097
+    },
+    {
+      "filename": "1924.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9988042116165161
+    },
+    {
+      "filename": "2152.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.76435786485672
+    },
+    {
+      "filename": "2037.jpg",
+      "class": "5",
+      "period": "5",
+      "weather": "",
+      "confidence": 0.9993934631347656
+    },
+    {
+      "filename": "1558.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.997683048248291
+    },
+    {
+      "filename": "1800.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.971439778804779
+    },
+    {
+      "filename": "1487.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9961836934089661
+    },
+    {
+      "filename": "1564.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9716005921363831
+    },
+    {
+      "filename": "1536.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9913936257362366
+    },
+    {
+      "filename": "1786.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9061365723609924
+    },
+    {
+      "filename": "1140.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.5665343403816223
+    },
+    {
+      "filename": "1624.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9978722333908081
+    },
+    {
+      "filename": "1598.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9982908368110657
+    },
+    {
+      "filename": "1667.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9920724034309387
+    },
+    {
+      "filename": "140.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9816585183143616
+    },
+    {
+      "filename": "1103.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.790556013584137
+    },
+    {
+      "filename": "1571.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9644628167152405
+    },
+    {
+      "filename": "1427.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.31846633553504944
+    },
+    {
+      "filename": "1522.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9738662242889404
+    },
+    {
+      "filename": "1716.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9604416489601135
+    },
+    {
+      "filename": "1474.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9819920063018799
+    },
+    {
+      "filename": "1058.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9735903143882751
+    },
+    {
+      "filename": "1763.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9921338558197021
+    },
+    {
+      "filename": "1697.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9991410970687866
+    },
+    {
+      "filename": "1185.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.6676543951034546
+    },
+    {
+      "filename": "1756.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.8362637162208557
+    },
+    {
+      "filename": "1678.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9850317239761353
+    },
+    {
+      "filename": "1414.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.989556610584259
+    },
+    {
+      "filename": "1814.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.4665839374065399
+    },
+    {
+      "filename": "1702.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.8290576934814453
+    },
+    {
+      "filename": "1686.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9584524631500244
+    },
+    {
+      "filename": "1200.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.7872223854064941
+    },
+    {
+      "filename": "1493.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9930436611175537
+    },
+    {
+      "filename": "1823.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.7619313597679138
+    },
+    {
+      "filename": "1399.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.998315691947937
+    },
+    {
+      "filename": "1672.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.5985950827598572
+    },
+    {
+      "filename": "1724.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9780489802360535
+    },
+    {
+      "filename": "1817.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9808617234230042
+    },
+    {
+      "filename": "1567.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.4369291067123413
+    },
+    {
+      "filename": "1570.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9527291655540466
+    },
+    {
+      "filename": "1480.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9932634234428406
+    },
+    {
+      "filename": "1557.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9958979487419128
+    },
+    {
+      "filename": "1250.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9750546813011169
+    },
+    {
+      "filename": "103.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9831030368804932
+    },
+    {
+      "filename": "1662.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9987170696258545
+    },
+    {
+      "filename": "1220.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9724623560905457
+    },
+    {
+      "filename": "1665.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.655996561050415
+    },
+    {
+      "filename": "1030.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9938117265701294
+    },
+    {
+      "filename": "119.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9751349091529846
+    },
+    {
+      "filename": "1262.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.5789968967437744
+    },
+    {
+      "filename": "1797.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9868907332420349
+    },
+    {
+      "filename": "1639.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9740269184112549
+    },
+    {
+      "filename": "1682.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9755417108535767
+    },
+    {
+      "filename": "1644.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9677644968032837
+    },
+    {
+      "filename": "1461.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.8749581575393677
+    },
+    {
+      "filename": "1090.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9992868304252625
+    },
+    {
+      "filename": "1614.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.995693027973175
+    },
+    {
+      "filename": "1616.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9816474318504333
+    },
+    {
+      "filename": "1535.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9865533709526062
+    },
+    {
+      "filename": "1183.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9940546154975891
+    },
+    {
+      "filename": "1525.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9811029434204102
+    },
+    {
+      "filename": "1776.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9047858715057373
+    },
+    {
+      "filename": "1150.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.986301064491272
+    },
+    {
+      "filename": "1372.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9694728255271912
+    },
+    {
+      "filename": "11.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9724345207214355
+    },
+    {
+      "filename": "1364.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.29284772276878357
+    },
+    {
+      "filename": "1828.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.944579005241394
+    },
+    {
+      "filename": "1791.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9959534406661987
+    },
+    {
+      "filename": "1676.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.762628972530365
+    },
+    {
+      "filename": "1750.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9970442652702332
+    },
+    {
+      "filename": "1822.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.5549118518829346
+    },
+    {
+      "filename": "1210.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.5883519053459167
+    },
+    {
+      "filename": "1703.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9918655753135681
+    },
+    {
+      "filename": "1637.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9957246780395508
+    },
+    {
+      "filename": "1462.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9551786184310913
+    },
+    {
+      "filename": "1511.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9006670713424683
+    },
+    {
+      "filename": "1240.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9894285798072815
+    },
+    {
+      "filename": "1620.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.4499126076698303
+    },
+    {
+      "filename": "1254.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.7506936192512512
+    },
+    {
+      "filename": "1587.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.7535635828971863
+    },
+    {
+      "filename": "1459.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9981702566146851
+    },
+    {
+      "filename": "1253.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.6700990796089172
+    },
+    {
+      "filename": "1714.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.9992039799690247
+    },
+    {
+      "filename": "1736.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.6981867551803589
+    },
+    {
+      "filename": "0821.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9981960654258728
+    },
+    {
+      "filename": "0598.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9986432194709778
+    },
+    {
+      "filename": "0808.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9845350980758667
+    },
+    {
+      "filename": "0643.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.996825098991394
+    },
+    {
+      "filename": "0714.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.998890221118927
+    },
+    {
+      "filename": "0745.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9947385191917419
+    },
+    {
+      "filename": "0752.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.4503263533115387
+    },
+    {
+      "filename": "0812.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9931332468986511
+    },
+    {
+      "filename": "0667.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.8454089760780334
+    },
+    {
+      "filename": "0614.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9199487566947937
+    },
+    {
+      "filename": "0701.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9925898313522339
+    },
+    {
+      "filename": "0592.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9885224103927612
+    },
+    {
+      "filename": "0684.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9934211373329163
+    },
+    {
+      "filename": "0605.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9985960125923157
+    },
+    {
+      "filename": "0631.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.6256980299949646
+    },
+    {
+      "filename": "0717.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9976638555526733
+    },
+    {
+      "filename": "0732.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9960747957229614
+    },
+    {
+      "filename": "0738.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9527258276939392
+    },
+    {
+      "filename": "0692.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.795206606388092
+    },
+    {
+      "filename": "0604.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9416890144348145
+    },
+    {
+      "filename": "0616.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9614565968513489
+    },
+    {
+      "filename": "0652.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.8200943470001221
+    },
+    {
+      "filename": "0668.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9628443121910095
+    },
+    {
+      "filename": "0664.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9937683343887329
+    },
+    {
+      "filename": "0761.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9959744811058044
+    },
+    {
+      "filename": "0659.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.4900764524936676
+    },
+    {
+      "filename": "0730.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9656487703323364
+    },
+    {
+      "filename": "0778.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9999244213104248
+    },
+    {
+      "filename": "0776.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9970560073852539
+    },
+    {
+      "filename": "0733.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9424172043800354
+    },
+    {
+      "filename": "0770.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9930169582366943
+    },
+    {
+      "filename": "0696.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9910743832588196
+    },
+    {
+      "filename": "0640.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9739775061607361
+    },
+    {
+      "filename": "0644.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9718242287635803
+    },
+    {
+      "filename": "0676.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9952066540718079
+    },
+    {
+      "filename": "0617.jpg",
+      "class": "7",
+      "period": "7",
+      "weather": "",
+      "confidence": 0.9738329648971558
+    },
+    {
+      "filename": "5991.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9981105327606201
+    },
+    {
+      "filename": "5445.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.8570183515548706
+    },
+    {
+      "filename": "5946.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9983968138694763
+    },
+    {
+      "filename": "5035.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.8542366027832031
+    },
+    {
+      "filename": "5062.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.994301438331604
+    },
+    {
+      "filename": "5249.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9816619753837585
+    },
+    {
+      "filename": "5282.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9987781643867493
+    },
+    {
+      "filename": "5828.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9960224628448486
+    },
+    {
+      "filename": "5640.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.997704803943634
+    },
+    {
+      "filename": "5161.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9984080195426941
+    },
+    {
+      "filename": "5184.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9951308965682983
+    },
+    {
+      "filename": "5681.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.8425195813179016
+    },
+    {
+      "filename": "5964.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9983432292938232
+    },
+    {
+      "filename": "5945.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9894483089447021
+    },
+    {
+      "filename": "5622.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.7313857674598694
+    },
+    {
+      "filename": "6066.jpg",
+      "class": "0",
+      "period": "0",
+      "weather": "",
+      "confidence": 0.3977527916431427
+    },
+    {
+      "filename": "5125.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.999560534954071
+    },
+    {
+      "filename": "5473.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9772769212722778
+    },
+    {
+      "filename": "5783.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9112560153007507
+    },
+    {
+      "filename": "5705.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9646021723747253
+    },
+    {
+      "filename": "5259.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9997373223304749
+    },
+    {
+      "filename": "6088.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.7321932911872864
+    },
+    {
+      "filename": "4944.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9993649125099182
+    },
+    {
+      "filename": "5902.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9965020418167114
+    },
+    {
+      "filename": "5312.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9990938901901245
+    },
+    {
+      "filename": "5678.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.7970409989356995
+    },
+    {
+      "filename": "5134.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9993471503257751
+    },
+    {
+      "filename": "5476.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9991636276245117
+    },
+    {
+      "filename": "4968.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.45414063334465027
+    },
+    {
+      "filename": "4934.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9809611439704895
+    },
+    {
+      "filename": "5322.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9978768825531006
+    },
+    {
+      "filename": "5418.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.8710944056510925
+    },
+    {
+      "filename": "5918.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9902695417404175
+    },
+    {
+      "filename": "5951.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9994007349014282
+    },
+    {
+      "filename": "5343.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9990346431732178
+    },
+    {
+      "filename": "5369.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.981795608997345
+    },
+    {
+      "filename": "5578.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.6418284773826599
+    },
+    {
+      "filename": "5818.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9413536190986633
+    },
+    {
+      "filename": "5195.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9614065885543823
+    },
+    {
+      "filename": "5110.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.99826979637146
+    },
+    {
+      "filename": "5932.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.5016428828239441
+    },
+    {
+      "filename": "5254.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9979487061500549
+    },
+    {
+      "filename": "5275.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.8990453481674194
+    },
+    {
+      "filename": "5358.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9965569972991943
+    },
+    {
+      "filename": "5490.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9839161038398743
+    },
+    {
+      "filename": "5855.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9980923533439636
+    },
+    {
+      "filename": "4939.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9697703123092651
+    },
+    {
+      "filename": "5048.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.966749370098114
+    },
+    {
+      "filename": "5571.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9955924153327942
+    },
+    {
+      "filename": "5292.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9583369493484497
+    },
+    {
+      "filename": "5611.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9083794355392456
+    },
+    {
+      "filename": "5928.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9992965459823608
+    },
+    {
+      "filename": "5095.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.985589325428009
+    },
+    {
+      "filename": "5299.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9957907795906067
+    },
+    {
+      "filename": "5577.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.7232137322425842
+    },
+    {
+      "filename": "5223.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9934146404266357
+    },
+    {
+      "filename": "5867.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9775511622428894
+    },
+    {
+      "filename": "6069.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9966946840286255
+    },
+    {
+      "filename": "5631.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.5365815758705139
+    },
+    {
+      "filename": "5340.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9997014403343201
+    },
+    {
+      "filename": "5211.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.6631105542182922
+    },
+    {
+      "filename": "5238.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.7030865550041199
+    },
+    {
+      "filename": "5040.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9774491190910339
+    },
+    {
+      "filename": "5776.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9918420314788818
+    },
+    {
+      "filename": "6033.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9263333678245544
+    },
+    {
+      "filename": "5711.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.8911997079849243
+    },
+    {
+      "filename": "5175.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.976611316204071
+    },
+    {
+      "filename": "5954.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9765492677688599
+    },
+    {
+      "filename": "5328.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9982567429542542
+    },
+    {
+      "filename": "5897.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.5009174346923828
+    },
+    {
+      "filename": "5075.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9226599335670471
+    },
+    {
+      "filename": "5039.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9961515069007874
+    },
+    {
+      "filename": "5893.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9992769360542297
+    },
+    {
+      "filename": "5171.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9927491545677185
+    },
+    {
+      "filename": "5879.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9909620881080627
+    },
+    {
+      "filename": "5532.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.5718047022819519
+    },
+    {
+      "filename": "5463.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9927220940589905
+    },
+    {
+      "filename": "5691.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.46120819449424744
+    },
+    {
+      "filename": "5608.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9884088635444641
+    },
+    {
+      "filename": "5791.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9993584752082825
+    },
+    {
+      "filename": "5558.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9922139048576355
+    },
+    {
+      "filename": "5387.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9532967209815979
+    },
+    {
+      "filename": "5657.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9950897097587585
+    },
+    {
+      "filename": "6014.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9970863461494446
+    },
+    {
+      "filename": "5112.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9960240125656128
+    },
+    {
+      "filename": "5617.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.7289060950279236
+    },
+    {
+      "filename": "5304.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9954349398612976
+    },
+    {
+      "filename": "6081.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9098722338676453
+    },
+    {
+      "filename": "5192.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9932950139045715
+    },
+    {
+      "filename": "5894.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.8914362192153931
+    },
+    {
+      "filename": "5129.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9991784691810608
+    },
+    {
+      "filename": "5531.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.74237060546875
+    },
+    {
+      "filename": "5300.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9984594583511353
+    },
+    {
+      "filename": "5278.jpg",
+      "class": "2",
+      "period": "2",
+      "weather": "",
+      "confidence": 0.6053969860076904
+    },
+    {
+      "filename": "5544.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9990836381912231
+    },
+    {
+      "filename": "5968.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.3232915699481964
+    },
+    {
+      "filename": "5664.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.7612553834915161
+    },
+    {
+      "filename": "5904.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9980438947677612
+    },
+    {
+      "filename": "5385.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.7827240824699402
+    },
+    {
+      "filename": "5632.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.8736096620559692
+    },
+    {
+      "filename": "5318.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9995144605636597
+    },
+    {
+      "filename": "5002.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9922376275062561
+    },
+    {
+      "filename": "5725.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9219866394996643
+    },
+    {
+      "filename": "5758.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9990984201431274
+    },
+    {
+      "filename": "5787.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9924774765968323
+    },
+    {
+      "filename": "5461.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9973338842391968
+    },
+    {
+      "filename": "5535.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.9520859122276306
+    },
+    {
+      "filename": "5948.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9890320897102356
+    },
+    {
+      "filename": "4982.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.970310628414154
+    },
+    {
+      "filename": "5216.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9956717491149902
+    },
+    {
+      "filename": "5584.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9982767105102539
+    },
+    {
+      "filename": "5757.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9918093085289001
+    },
+    {
+      "filename": "5046.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9992627501487732
+    },
+    {
+      "filename": "5422.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9401240944862366
+    },
+    {
+      "filename": "5989.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9636785387992859
+    },
+    {
+      "filename": "5237.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9970017075538635
+    },
+    {
+      "filename": "5315.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9982847571372986
+    },
+    {
+      "filename": "6042.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9645810127258301
+    },
+    {
+      "filename": "5464.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9924290776252747
+    },
+    {
+      "filename": "5497.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9989882111549377
+    },
+    {
+      "filename": "5595.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9994807839393616
+    },
+    {
+      "filename": "5496.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9845726490020752
+    },
+    {
+      "filename": "5618.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9195276498794556
+    },
+    {
+      "filename": "5060.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9997236132621765
+    },
+    {
+      "filename": "5916.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.4181356132030487
+    },
+    {
+      "filename": "5151.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9723949432373047
+    },
+    {
+      "filename": "5541.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.999427855014801
+    },
+    {
+      "filename": "5508.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9475899338722229
+    },
+    {
+      "filename": "5696.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.5999155640602112
+    },
+    {
+      "filename": "5977.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9901672601699829
+    },
+    {
+      "filename": "4945.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9762440919876099
+    },
+    {
+      "filename": "5139.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9908663630485535
+    },
+    {
+      "filename": "5743.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.3420363962650299
+    },
+    {
+      "filename": "5996.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.6585620641708374
+    },
+    {
+      "filename": "5548.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9865297079086304
+    },
+    {
+      "filename": "5885.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.997028648853302
+    },
+    {
+      "filename": "5376.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9976734519004822
+    },
+    {
+      "filename": "6060.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9803286790847778
+    },
+    {
+      "filename": "5870.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9562062621116638
+    },
+    {
+      "filename": "5644.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9127168655395508
+    },
+    {
+      "filename": "5701.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9786520600318909
+    },
+    {
+      "filename": "5797.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.5850738286972046
+    },
+    {
+      "filename": "5493.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9990922212600708
+    },
+    {
+      "filename": "5555.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.8469521403312683
+    },
+    {
+      "filename": "5446.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9987791180610657
+    },
+    {
+      "filename": "5388.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9980586171150208
+    },
+    {
+      "filename": "4947.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9996325969696045
+    },
+    {
+      "filename": "5284.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9513084292411804
+    },
+    {
+      "filename": "5200.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.875369668006897
+    },
+    {
+      "filename": "5900.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9995607733726501
+    },
+    {
+      "filename": "4948.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9979910850524902
+    },
+    {
+      "filename": "4971.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9994899034500122
+    },
+    {
+      "filename": "5981.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9969944953918457
+    },
+    {
+      "filename": "5768.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9241779446601868
+    },
+    {
+      "filename": "5481.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9883158802986145
+    },
+    {
+      "filename": "5353.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9985262155532837
+    },
+    {
+      "filename": "5391.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9976317882537842
+    },
+    {
+      "filename": "5383.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9751360416412354
+    },
+    {
+      "filename": "5368.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9652166366577148
+    },
+    {
+      "filename": "5263.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.8925411701202393
+    },
+    {
+      "filename": "5031.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9885308146476746
+    },
+    {
+      "filename": "5721.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9852222800254822
+    },
+    {
+      "filename": "4986.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9948559999465942
+    },
+    {
+      "filename": "5513.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9649492502212524
+    },
+    {
+      "filename": "5115.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.8709214925765991
+    },
+    {
+      "filename": "5459.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9904904365539551
+    },
+    {
+      "filename": "5264.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9969103932380676
+    },
+    {
+      "filename": "5635.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9982361793518066
+    },
+    {
+      "filename": "5646.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9686734080314636
+    },
+    {
+      "filename": "6059.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9994513392448425
+    },
+    {
+      "filename": "5901.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9951664209365845
+    },
+    {
+      "filename": "5293.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.996370792388916
+    },
+    {
+      "filename": "5843.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.6771836280822754
+    },
+    {
+      "filename": "5931.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.9986212253570557
+    },
+    {
+      "filename": "3426.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9957208037376404
+    },
+    {
+      "filename": "3324.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.954988420009613
+    },
+    {
+      "filename": "3542.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9889962673187256
+    },
+    {
+      "filename": "3175.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9210003018379211
+    },
+    {
+      "filename": "2912.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9655535817146301
+    },
+    {
+      "filename": "3496.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9973957538604736
+    },
+    {
+      "filename": "3321.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9971531629562378
+    },
+    {
+      "filename": "3373.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.8961042165756226
+    },
+    {
+      "filename": "3535.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9936091899871826
+    },
+    {
+      "filename": "3139.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9608164429664612
+    },
+    {
+      "filename": "3191.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9973377585411072
+    },
+    {
+      "filename": "3263.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9877641797065735
+    },
+    {
+      "filename": "3264.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9966854453086853
+    },
+    {
+      "filename": "3504.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9357588887214661
+    },
+    {
+      "filename": "3587.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9958307147026062
+    },
+    {
+      "filename": "3199.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9756145477294922
+    },
+    {
+      "filename": "3470.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9976189732551575
+    },
+    {
+      "filename": "3000.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.3938360810279846
+    },
+    {
+      "filename": "2978.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.4929153621196747
+    },
+    {
+      "filename": "2923.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.8853520750999451
+    },
+    {
+      "filename": "3537.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9967473745346069
+    },
+    {
+      "filename": "3113.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9921453595161438
+    },
+    {
+      "filename": "3508.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9854760766029358
+    },
+    {
+      "filename": "3323.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.983143150806427
+    },
+    {
+      "filename": "3312.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9963980913162231
+    },
+    {
+      "filename": "3269.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.6313785910606384
+    },
+    {
+      "filename": "3317.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9965463280677795
+    },
+    {
+      "filename": "3596.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9855940937995911
+    },
+    {
+      "filename": "2996.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9955493211746216
+    },
+    {
+      "filename": "3069.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.928368091583252
+    },
+    {
+      "filename": "2908.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9969356060028076
+    },
+    {
+      "filename": "3152.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.99210524559021
+    },
+    {
+      "filename": "3276.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9722045660018921
+    },
+    {
+      "filename": "2944.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9981037378311157
+    },
+    {
+      "filename": "3081.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9970357418060303
+    },
+    {
+      "filename": "3145.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.8329938650131226
+    },
+    {
+      "filename": "3436.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.989867091178894
+    },
+    {
+      "filename": "3430.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9979769587516785
+    },
+    {
+      "filename": "3521.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9947456121444702
+    },
+    {
+      "filename": "2942.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9853923916816711
+    },
+    {
+      "filename": "3107.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9264920353889465
+    },
+    {
+      "filename": "3200.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9923316240310669
+    },
+    {
+      "filename": "3438.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9858270287513733
+    },
+    {
+      "filename": "3114.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9974279999732971
+    },
+    {
+      "filename": "2918.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9928529858589172
+    },
+    {
+      "filename": "3357.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9908321499824524
+    },
+    {
+      "filename": "3414.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.6249940395355225
+    },
+    {
+      "filename": "3087.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9327542781829834
+    },
+    {
+      "filename": "2966.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9597406387329102
+    },
+    {
+      "filename": "3519.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9979454874992371
+    },
+    {
+      "filename": "3201.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9947073459625244
+    },
+    {
+      "filename": "3441.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.8684369921684265
+    },
+    {
+      "filename": "3568.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9892141222953796
+    },
+    {
+      "filename": "3571.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.8949006199836731
+    },
+    {
+      "filename": "3301.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.8805837631225586
+    },
+    {
+      "filename": "2946.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9963815212249756
+    },
+    {
+      "filename": "3531.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9949276447296143
+    },
+    {
+      "filename": "2989.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9952417612075806
+    },
+    {
+      "filename": "3588.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9824137687683105
+    },
+    {
+      "filename": "3135.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9968152642250061
+    },
+    {
+      "filename": "3177.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9952179789543152
+    },
+    {
+      "filename": "2973.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9388567209243774
+    },
+    {
+      "filename": "2998.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9914472103118896
+    },
+    {
+      "filename": "3353.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9909580945968628
+    },
+    {
+      "filename": "3522.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.994745135307312
+    },
+    {
+      "filename": "3390.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9938166737556458
+    },
+    {
+      "filename": "3056.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9976593255996704
+    },
+    {
+      "filename": "3001.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9707392454147339
+    },
+    {
+      "filename": "2913.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9856895208358765
+    },
+    {
+      "filename": "3559.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.8795470595359802
+    },
+    {
+      "filename": "3306.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9119047522544861
+    },
+    {
+      "filename": "3072.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9962683320045471
+    },
+    {
+      "filename": "2961.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9950612187385559
+    },
+    {
+      "filename": "3536.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9775452613830566
+    },
+    {
+      "filename": "3471.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.8583226799964905
+    },
+    {
+      "filename": "3254.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9915693402290344
+    },
+    {
+      "filename": "3318.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.976325273513794
+    },
+    {
+      "filename": "3428.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.978855550289154
+    },
+    {
+      "filename": "3127.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9980721473693848
+    },
+    {
+      "filename": "3010.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9967201352119446
+    },
+    {
+      "filename": "3073.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.8516184091567993
+    },
+    {
+      "filename": "3365.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9455797076225281
+    },
+    {
+      "filename": "3143.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9972478747367859
+    },
+    {
+      "filename": "3029.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9892372488975525
+    },
+    {
+      "filename": "3049.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9953426122665405
+    },
+    {
+      "filename": "3315.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.6618345975875854
+    },
+    {
+      "filename": "3260.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9944320321083069
+    },
+    {
+      "filename": "3499.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9867448210716248
+    },
+    {
+      "filename": "3222.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9977002739906311
+    },
+    {
+      "filename": "3167.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.962805986404419
+    },
+    {
+      "filename": "3403.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9939199686050415
+    },
+    {
+      "filename": "3476.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.5586660504341125
+    },
+    {
+      "filename": "3480.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.939957857131958
+    },
+    {
+      "filename": "3287.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.835319459438324
+    },
+    {
+      "filename": "3091.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.635273277759552
+    },
+    {
+      "filename": "3402.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9881673455238342
+    },
+    {
+      "filename": "3478.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.81656813621521
+    },
+    {
+      "filename": "3473.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9914503693580627
+    },
+    {
+      "filename": "3331.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9958922863006592
+    },
+    {
+      "filename": "3116.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.997096061706543
+    },
+    {
+      "filename": "3314.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9680116772651672
+    },
+    {
+      "filename": "3190.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9936677813529968
+    },
+    {
+      "filename": "3534.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9879406690597534
+    },
+    {
+      "filename": "3282.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.9544126987457275
+    },
+    {
+      "filename": "3486.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.9824569821357727
+    },
+    {
+      "filename": "1437.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.2472582757472992
+    },
+    {
+      "filename": "1052.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.8979846239089966
+    },
+    {
+      "filename": "1239.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9664301872253418
+    },
+    {
+      "filename": "0924.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.972510576248169
+    },
+    {
+      "filename": "1380.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9667578339576721
+    },
+    {
+      "filename": "1092.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9910412430763245
+    },
+    {
+      "filename": "1068.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9713736772537231
+    },
+    {
+      "filename": "1085.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.8236479163169861
+    },
+    {
+      "filename": "1205.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9321146607398987
+    },
+    {
+      "filename": "1101.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.8929589986801147
+    },
+    {
+      "filename": "0971.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9010847806930542
+    },
+    {
+      "filename": "0989.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9995612502098083
+    },
+    {
+      "filename": "1194.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.717111349105835
+    },
+    {
+      "filename": "1301.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9248645305633545
+    },
+    {
+      "filename": "0868.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.7047553658485413
+    },
+    {
+      "filename": "0926.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.5794892907142639
+    },
+    {
+      "filename": "0988.jpg",
+      "class": "9",
+      "period": "9",
+      "weather": "",
+      "confidence": 0.323838472366333
+    },
+    {
+      "filename": "1353.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.6321673393249512
+    },
+    {
+      "filename": "1112.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9511622190475464
+    },
+    {
+      "filename": "0852.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9585246443748474
+    },
+    {
+      "filename": "1405.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.845256507396698
+    },
+    {
+      "filename": "1396.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9987722039222717
+    },
+    {
+      "filename": "1057.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9646275043487549
+    },
+    {
+      "filename": "1137.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.3468421697616577
+    },
+    {
+      "filename": "0836.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.6391490697860718
+    },
+    {
+      "filename": "1139.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9983737468719482
+    },
+    {
+      "filename": "0968.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9910879731178284
+    },
+    {
+      "filename": "1360.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.7481323480606079
+    },
+    {
+      "filename": "0846.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.5182998180389404
+    },
+    {
+      "filename": "1121.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9965745210647583
+    },
+    {
+      "filename": "0865.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.8941971063613892
+    },
+    {
+      "filename": "0830.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.4569110870361328
+    },
+    {
+      "filename": "1236.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.885724663734436
+    },
+    {
+      "filename": "1288.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.7398748397827148
+    },
+    {
+      "filename": "1293.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.7498606443405151
+    },
+    {
+      "filename": "1198.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9914924502372742
+    },
+    {
+      "filename": "1090.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9973242282867432
+    },
+    {
+      "filename": "1404.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9761949181556702
+    },
+    {
+      "filename": "1214.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.6325136423110962
+    },
+    {
+      "filename": "1049.jpg",
+      "class": "6",
+      "period": "6",
+      "weather": "",
+      "confidence": 0.8995653390884399
+    },
+    {
+      "filename": "1388.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9951411485671997
+    },
+    {
+      "filename": "1076.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9596589207649231
+    },
+    {
+      "filename": "1161.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.996885359287262
+    },
+    {
+      "filename": "1270.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9971160888671875
+    },
+    {
+      "filename": "1252.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.5300520658493042
+    },
+    {
+      "filename": "1210.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.5039225816726685
+    },
+    {
+      "filename": "1162.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9847212433815002
+    },
+    {
+      "filename": "1425.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.8619374632835388
+    },
+    {
+      "filename": "1152.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9777218699455261
+    },
+    {
+      "filename": "1190.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.4694220721721649
+    },
+    {
+      "filename": "1283.jpg",
+      "class": "1",
+      "period": "1",
+      "weather": "",
+      "confidence": 0.36420345306396484
+    },
+    {
+      "filename": "1376.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.47236037254333496
+    },
+    {
+      "filename": "0991.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9829787611961365
+    },
+    {
+      "filename": "1175.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9997637867927551
+    },
+    {
+      "filename": "1346.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.979887843132019
+    },
+    {
+      "filename": "1241.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9957007765769958
+    },
+    {
+      "filename": "1393.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.5510050058364868
+    },
+    {
+      "filename": "1014.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9962946772575378
+    },
+    {
+      "filename": "1000.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9934207797050476
+    },
+    {
+      "filename": "0936.jpg",
+      "class": "8",
+      "period": "8",
+      "weather": "",
+      "confidence": 0.35702285170555115
+    },
+    {
+      "filename": "1267.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9986483454704285
+    },
+    {
+      "filename": "1299.jpg",
+      "class": "4",
+      "period": "4",
+      "weather": "",
+      "confidence": 0.35435599088668823
+    },
+    {
+      "filename": "1196.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9926089644432068
+    },
+    {
+      "filename": "0938.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9830071926116943
+    },
+    {
+      "filename": "1445.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9708267450332642
+    },
+    {
+      "filename": "1423.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9974740147590637
+    },
+    {
+      "filename": "1446.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9994133710861206
+    },
+    {
+      "filename": "1013.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.6721649765968323
+    },
+    {
+      "filename": "1413.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.8017362356185913
+    },
+    {
+      "filename": "1084.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.8127972483634949
+    },
+    {
+      "filename": "1368.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9969173669815063
+    },
+    {
+      "filename": "1027.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.5783352851867676
+    },
+    {
+      "filename": "1024.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.924296498298645
+    },
+    {
+      "filename": "1224.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9499234557151794
+    },
+    {
+      "filename": "1374.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.5992915630340576
+    },
+    {
+      "filename": "1066.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.5522383451461792
+    },
+    {
+      "filename": "0933.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.8399296998977661
+    },
+    {
+      "filename": "0929.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9934984445571899
+    },
+    {
+      "filename": "1361.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.577796995639801
+    },
+    {
+      "filename": "1051.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.8683054447174072
+    },
+    {
+      "filename": "0909.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9984272718429565
+    },
+    {
+      "filename": "1141.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.7919127345085144
+    },
+    {
+      "filename": "0902.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9857054948806763
+    },
+    {
+      "filename": "0871.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9834407567977905
+    },
+    {
+      "filename": "1371.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9899319410324097
+    },
+    {
+      "filename": "1102.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.4897717535495758
+    },
+    {
+      "filename": "0889.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9524875283241272
+    },
+    {
+      "filename": "1207.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.9995532631874084
+    },
+    {
+      "filename": "1255.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.8386818170547485
+    },
+    {
+      "filename": "1401.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.8936890959739685
+    },
+    {
+      "filename": "1199.jpg",
+      "class": "3",
+      "period": "3",
+      "weather": "",
+      "confidence": 0.3401143550872803
+    },
+    {
+      "filename": "0892.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.983742356300354
+    },
+    {
+      "filename": "1309.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.5631474256515503
+    },
+    {
+      "filename": "0911.jpg",
+      "class": "10",
+      "period": "10",
+      "weather": "",
+      "confidence": 0.7901387810707092
+    }
+  ]
+}
